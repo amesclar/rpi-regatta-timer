@@ -1,0 +1,21 @@
+flowchart TB
+    A[["initialize
+    in_sequence = no"]] --> B{in_sequence}
+    B -- yes --> B
+    B -- no --> C{1Min button press}
+    C -- yes --> D["start_time = utime.time()
+    in_sequence = yes"]
+    D --> E(["call 1Min buzzer"])
+    C -- no --> F{2Min button press}
+    F -- yes --> G["start_time = utime.time()
+    in_sequence = yes"]
+    G --> H(["call 2Min buzzer"])
+    G -- no --> I{3Min button press}
+    I -- yes --> J["start_time = utime.time()
+    in_sequence = yes"]
+    J --> K(["call 3Min buzzer"])
+    I -- no --> L{5min button press}
+    L -- yes --> M["start_time = utime.time()
+    in_sequence = yes"]
+    M --> N(["call 5Min buzzer"])
+    L -- no --> B

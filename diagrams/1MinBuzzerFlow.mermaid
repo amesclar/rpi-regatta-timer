@@ -1,0 +1,16 @@
+flowchart TB
+    A[["start_time"]] --> B["current_time = utime.time()"]
+    B -- yes --> C["| elapsed | countdown | long | short |
+    | --- | --- | --- | --- |
+    |  0 | 60 | 1 | 0 |
+    | 30 | 30 | 0 | 3 |
+    | 40 | 20 | 0 | 2 |
+    | 50 | 10 | 0 | 1 |
+    | 55 |  5 | 0 | 1 |
+    | 56 |  4 | 0 | 1 |
+    | 57 |  3 | 0 | 1 |
+    | 58 |  2 | 0 | 1 |
+    | 59 |  1 | 0 | 1 |
+    | 60 |  0 | 1 | 0 |
+"]
+style B text-align:left
